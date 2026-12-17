@@ -1,0 +1,11 @@
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Suspension.move_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.center_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.holder_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.split_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.mixed_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Suspension.extension_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact exponents and rational clock verified.
+Symbolic coefficient checks passed on 682 binary words.
